@@ -1,0 +1,10 @@
+syntax = "proto3";
+package fluid.hosting.v1;
+
+message HostingRecord {
+  string owner = 1;
+  string cid = 2;
+  uint64 size = 3;
+  uint64 bandwidthUsed = 4;
+  uint64 timestamp = 5;
+}
